@@ -1,5 +1,7 @@
 # Team Lift · Lantern Workshop
 
+**[Get it on Fab](https://www.fab.com/listings/7bbff4a0-c9cf-4258-886c-ec2dfb923268)** · [Illustrated guide](https://heyheythere.com/docs/team-lift/)
+
 [Download the Windows demo](https://github.com/heyheythere-games/team-lift-demo/releases/latest)
 
 Carry the lantern through the gate and light the beacon. Try both couriers yourself or share one keyboard with a friend.
